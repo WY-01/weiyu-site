@@ -25,7 +25,7 @@ body {
   max-width: 720px; margin: 0 auto; padding: 10px 16px;
   display: flex; align-items: center; gap: 10px;
 }
-.topbar img { width: 30px; height: 30px; border-radius: 7px; background:#fff; }
+.topbar img { width: 30px; height: 30px; border-radius: 7px; background:#fff; object-fit: contain; padding: 3px; }
 .topbar .t { color: #fff; font-size: 16px; font-weight: 700; }
 .topbar a.home { margin-left: auto; color: #cfe0f5; font-size: 13px; text-decoration: none; }
 
