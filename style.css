@@ -1,0 +1,125 @@
+:root {
+  --brand: #15355F;
+  --brand-light: #2E5A96;
+  --bg: #F5F7FA;
+  --card: #FFFFFF;
+  --line: #E3E8EF;
+  --text: #2B3440;
+  --muted: #6B7684;
+  --accent: #E8F0FA;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.9; font-size: 16px;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 60px; }
+
+/* 顶部导航 */
+.topbar {
+  position: sticky; top: 0; z-index: 50; background: var(--brand);
+  box-shadow: 0 1px 8px rgba(0,0,0,.18);
+}
+.topbar-inner {
+  max-width: 720px; margin: 0 auto; padding: 10px 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.topbar img { width: 30px; height: 30px; border-radius: 7px; background:#fff; }
+.topbar .t { color: #fff; font-size: 16px; font-weight: 700; }
+.topbar a.home { margin-left: auto; color: #cfe0f5; font-size: 13px; text-decoration: none; }
+
+/* 章节导航条 */
+.navbar {
+  position: sticky; top: 50px; z-index: 40; background: #fff;
+  border-bottom: 1px solid var(--line); overflow-x: auto; white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+.navbar::-webkit-scrollbar { display: none; }
+.navbar-inner { max-width: 720px; margin: 0 auto; padding: 0 8px; }
+.navbar a {
+  display: inline-block; padding: 11px 11px; font-size: 13.5px;
+  color: var(--muted); text-decoration: none;
+}
+.navbar a:hover, .navbar a:active { color: var(--brand); font-weight: 600; }
+
+/* 头图 */
+.hero {
+  background: linear-gradient(160deg, var(--brand) 0%, var(--brand-light) 100%);
+  color: #fff; padding: 34px 20px 30px; text-align: center;
+}
+.hero h1 { font-size: 25px; letter-spacing: 1px; margin-bottom: 8px; }
+.hero p { font-size: 14px; color: #d4e2f4; }
+
+/* 卡片与章节 */
+.card {
+  background: var(--card); border-radius: 14px; padding: 20px 18px;
+  margin: 16px 0; box-shadow: 0 1px 4px rgba(20,40,70,.06);
+}
+h2.sec {
+  font-size: 19px; color: var(--brand); margin: 30px 0 4px;
+  padding-left: 11px; border-left: 5px solid var(--brand); line-height: 1.5;
+}
+h3 { font-size: 15.5px; margin: 16px 0 6px; color: var(--text); }
+p { margin: 8px 0; }
+ul, ol { padding-left: 22px; margin: 8px 0; }
+li { margin: 5px 0; }
+b, strong { color: var(--brand); }
+
+/* 步骤样式 */
+.steps { list-style: none; padding-left: 0; counter-reset: step; }
+.steps li {
+  counter-increment: step; position: relative;
+  padding-left: 36px; margin: 11px 0; line-height: 1.85;
+}
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 3px;
+  width: 23px; height: 23px; border-radius: 50%;
+  background: var(--brand); color: #fff; font-size: 13px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* 截图 */
+figure { margin: 14px 0 6px; text-align: center; }
+figure img {
+  width: 100%; max-width: 300px; border-radius: 12px;
+  box-shadow: 0 3px 14px rgba(20,40,70,.16); border: 1px solid var(--line);
+}
+figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+
+/* 提示块 */
+.tip {
+  background: var(--accent); border-radius: 10px; padding: 11px 14px;
+  font-size: 14px; margin: 12px 0; line-height: 1.85;
+}
+.tip.warn { background: #FFF6E5; }
+.tip::before { content: "💡 "; }
+.tip.warn::before { content: "⚠️ "; }
+
+/* 常见问题折叠 */
+details {
+  background: var(--card); border-radius: 12px; margin: 10px 0;
+  border: 1px solid var(--line); overflow: hidden;
+}
+details summary {
+  padding: 15px 16px; font-weight: 600; cursor: pointer; list-style: none;
+  display: flex; justify-content: space-between; align-items: center; font-size: 15px;
+}
+details summary::after { content: "＋"; color: var(--brand); font-size: 18px; }
+details[open] summary::after { content: "－"; }
+details .ans { padding: 0 16px 15px; font-size: 14.5px; color: #444; line-height: 1.9; }
+
+/* 联系卡 */
+.contact {
+  background: var(--brand); color: #fff; border-radius: 14px;
+  padding: 22px 20px; margin: 22px 0; text-align: center;
+}
+.contact h3 { color: #fff; margin: 0 0 6px; }
+.contact a { color: #ffd479; font-size: 18px; font-weight: 700; text-decoration: none; }
+.contact p { color: #cfe0f5; font-size: 13px; margin-top: 8px; }
+
+footer {
+  text-align: center; color: var(--muted); font-size: 12.5px;
+  padding: 26px 16px 10px; line-height: 2;
+}
+footer a { color: var(--brand-light); text-decoration: none; }

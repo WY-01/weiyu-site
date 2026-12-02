@@ -4,39 +4,67 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>未雨 · 隐私政策</title>
-<style>
-  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #333; max-width: 720px; margin: 0 auto; padding: 32px 20px 60px; line-height: 1.9; }
-  h1 { color: #15355F; font-size: 24px; }
-  h2 { color: #15355F; font-size: 18px; margin-top: 28px; }
-  .meta { color: #666; font-size: 14px; }
-  a { color: #15355F; }
-  footer { margin-top: 40px; color: #999; font-size: 13px; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>未雨（WeiYu）隐私政策</h1>
-<p class="meta">生效日期：2026 年 11 月 5 日<br>开发者：未雨工作室<br>联系邮箱：<a href="mailto:weiyu.tpms@outlook.com">weiyu.tpms@outlook.com</a></p>
 
-<p>感谢您使用「未雨」（以下简称"本应用"）。本政策说明本应用在胎压监测功能中如何处理信息。</p>
+<div class="topbar">
+  <div class="topbar-inner">
+    <img src="images/logo.png" alt="未雨">
+    <div class="t">未雨 · 隐私政策</div>
+    <a class="home" href="index.html">← 返回</a>
+  </div>
+</div>
 
-<h2>1. 处理的信息与权限</h2>
-<p><b>蓝牙</b>：用于扫描和接收 SY-4300 胎压传感器的蓝牙广播，以区分传感器并显示胎压、温度和电压。应用可能保存设备标识（例如 MAC 地址或系统提供的设备标识）。<br>
-<b>附近设备/位置权限</b>：Android 系统版本可能要求附近设备权限或位置权限才能扫描蓝牙设备。本应用不读取、上传或追踪您的实际地理位置。</p>
+<div class="hero">
+  <h1>隐私政策</h1>
+  <p>生效日期：2026 年 11 月 5 日 · 开发者：未雨工作室</p>
+</div>
 
-<h2>2. 存储和使用</h2>
-<p>车辆、传感器绑定、胎压/温度读数和报警记录默认保存在您的设备本地 SQLite 数据库中，用于显示当前状态、趋势和报警。</p>
-<p>本应用不提供云端账户，也不会主动把上述数据上传到开发者服务器。设备系统可能具有自己的备份功能；如您不希望应用数据进入系统备份，请在系统备份设置中关闭，或卸载应用前清除应用数据。</p>
-<p>普通胎压和温度读数保留 90 天，报警记录保留 1 年，随后由应用自动清理。车辆和传感器配置不会因该清理任务被删除。您也可以通过系统设置清除应用数据。</p>
+<div class="wrap">
 
-<h2>3. 信息共享</h2>
-<p>本应用不包含广告，不向开发者服务器或广告平台上传胎压数据，也不会出售或出租您的信息。蓝牙扫描仍受 Android、iOS、Windows 及其系统服务的隐私规则约束。</p>
+<div class="card">
+  <p>感谢您使用「未雨」（以下简称"本应用"）。本政策说明本应用在胎压监测功能中如何处理信息。<b>一句话总结：数据只存在您的手机里，我们不收集、不上传、不共享任何个人信息。</b></p>
+</div>
 
-<h2>4. 您的选择</h2>
-<p>您可以拒绝蓝牙或附近设备权限；拒绝后将无法扫描和接收传感器数据。您可以随时在系统设置中撤销权限或清除应用数据。</p>
+<h2 class="sec">1. 处理的信息与权限</h2>
+<div class="card">
+  <p><b>蓝牙</b>：用于扫描和接收 SY-4300 胎压传感器的蓝牙广播，以区分传感器并显示胎压、温度和电压。应用可能保存设备标识（例如 MAC 地址或系统提供的设备标识）。</p>
+  <p><b>附近设备 / 位置权限</b>：Android 系统版本可能要求附近设备权限或位置权限才能扫描蓝牙设备。本应用不读取、上传或追踪您的实际地理位置。</p>
+</div>
 
-<h2>5. 政策更新与联系</h2>
-<p>政策发生重大变化时，我们会在应用内或发布页面提示。问题或隐私请求请发送至 <a href="mailto:weiyu.tpms@outlook.com"><b>weiyu.tpms@outlook.com</b></a>。</p>
+<h2 class="sec">2. 存储和使用</h2>
+<div class="card">
+  <p>车辆、传感器绑定、胎压/温度读数和报警记录默认保存在您的<b>设备本地</b> SQLite 数据库中，用于显示当前状态、趋势和报警。</p>
+  <p>本应用不提供云端账户，也不会主动把上述数据上传到开发者服务器。设备系统可能具有自己的备份功能；如您不希望应用数据进入系统备份，请在系统备份设置中关闭，或卸载应用前清除应用数据。</p>
+  <p>普通胎压和温度读数保留 <b>90 天</b>，报警记录保留 <b>1 年</b>，随后由应用自动清理。车辆和传感器配置不会因该清理任务被删除。您也可以通过系统设置清除应用数据。</p>
+</div>
 
-<footer><a href="index.html">← 返回支持页</a>　·　© 2026 未雨工作室</footer>
+<h2 class="sec">3. 信息共享</h2>
+<div class="card">
+  <p>本应用<b>不包含广告</b>，不向开发者服务器或广告平台上传胎压数据，也<b>不会出售或出租</b>您的信息。蓝牙扫描仍受 Android、iOS、Windows 及其系统服务的隐私规则约束。</p>
+</div>
+
+<h2 class="sec">4. 您的选择</h2>
+<div class="card">
+  <p>您可以拒绝蓝牙或附近设备权限；拒绝后将无法扫描和接收传感器数据。您可以随时在系统设置中撤销权限或清除应用数据。</p>
+</div>
+
+<h2 class="sec">5. 政策更新与联系</h2>
+<div class="card">
+  <p>政策发生重大变化时，我们会在应用内或发布页面提示。问题或隐私请求请发送至：</p>
+</div>
+
+<div class="contact">
+  <h3>隐私相关咨询</h3>
+  <a href="mailto:weiyu.tpms@outlook.com">weiyu.tpms@outlook.com</a>
+</div>
+
+<footer>
+  <a href="index.html">← 返回支持中心</a><br>
+  © 2026 未雨工作室
+</footer>
+
+</div>
 </body>
 </html>
