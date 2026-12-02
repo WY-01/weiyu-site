@@ -123,3 +123,18 @@ footer {
   padding: 26px 16px 10px; line-height: 2;
 }
 footer a { color: var(--brand-light); text-decoration: none; }
+
+/* Logo 与下载按钮 */
+.hero-logo {
+  width: 72px; height: 72px; object-fit: contain; background:#fff;
+  border-radius: 18px; padding: 9px; margin: 0 auto 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.22); display: block;
+}
+.dl { display:flex; gap:10px; justify-content:center; margin-top:18px; flex-wrap:wrap; }
+.dl-btn {
+  display:inline-block; padding: 11px 24px; border-radius: 999px;
+  font-size:15px; font-weight:700; text-decoration:none; min-width: 150px; text-align:center;
+}
+.dl-btn.ios { background:#fff; color:#15355F; }
+.dl-btn.android { background:rgba(255,255,255,.14); color:#fff; border:1px solid rgba(255,255,255,.55); }
+.dl-note { color:#c9d8ec; font-size:12px; margin-top:10px; }
